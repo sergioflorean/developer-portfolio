@@ -54,9 +54,11 @@ const Hero = () => {
         <ExternalLinkButton href="https://www.linkedin.com/in/sergio-flore%C3%A1n-ch%C3%A1vez-48aa01198">
           LinkedIn
         </ExternalLinkButton>
-        <Button variant="outlined" disabled>
+        <ExternalLinkButton
+          href={`${import.meta.env.BASE_URL}Sergio_Florean_Chavez_CV.pdf`}
+        >
           CV
-        </Button>
+        </ExternalLinkButton>
       </Stack>
     </Box>
   );
