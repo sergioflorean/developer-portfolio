@@ -60,6 +60,7 @@ export const projects: readonly Project[] = [
       "MongoDB",
       "Mongoose",
     ],
+    liveUrl: "https://quiz-flags-rho.vercel.app/",
     repositoryUrl: "https://github.com/sergioflorean/quiz-flags",
   },
 ];
