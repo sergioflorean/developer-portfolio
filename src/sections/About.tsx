@@ -15,10 +15,10 @@ const About = () => {
           About
         </Typography>
         <Typography color="text.secondary">
-          I work at Tata Consultancy Services as an L2 Application Engineer
-          supporting Walgreens Pharmacy. I automate tests with Java and Selenium
-          WebDriver and troubleshoot production issues by analyzing logs and
-          querying Oracle and DB2 databases with SQL.
+          I work at TCS as an L2 Application Engineer supporting Walgreens
+          Pharmacy. I automate tests with Java and Selenium WebDriver and
+          troubleshoot production issues by analyzing logs and querying Oracle
+          and DB2 databases with SQL.
         </Typography>
 
         <Typography color="text.secondary">
