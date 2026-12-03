@@ -23,7 +23,7 @@ const App = () => {
   return (
     <Box id="top" sx={{ minHeight: "100vh" }}>
       <Box component="header" sx={{ borderBottom: 1, borderColor: "divider" }}>
-        <Container maxWidth="md" sx={{ py: 2 }}>
+        <Container maxWidth="xl" sx={{ py: 2 }}>
           <Stack
             direction={{ xs: "column", sm: "row" }}
             spacing={1}
@@ -73,10 +73,20 @@ const App = () => {
         </Container>
       </Box>
 
-      <Container component="main" maxWidth="md" sx={{ py: { xs: 5, md: 8 } }}>
+      <Container component="main" maxWidth="xl" sx={{ py: { xs: 5, md: 8 } }}>
         <Stack spacing={{ xs: 6, md: 8 }}>
-          <Hero />
-          <About />
+          <Box
+            sx={{
+              display: "grid",
+              gridTemplateColumns: { xs: "1fr", lg: "1.1fr 1fr" },
+              gap: { xs: 6, lg: 8 },
+              alignItems: "center",
+            }}
+          >
+            <Hero />
+            <About />
+          </Box>
+
           <Skills />
           <Projects />
           <Experience />
