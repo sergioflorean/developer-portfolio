@@ -117,7 +117,15 @@ const Projects = () => {
                     {project.contribution}
                   </Typography>
 
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    color="primary.main"
+                    sx={{
+                      fontFamily: '"Courier New", monospace',
+                      fontWeight: 600,
+                      lineHeight: 1.7,
+                    }}
+                  >
                     {project.technologies.join(" · ")}
                   </Typography>
 
