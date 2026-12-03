@@ -7,7 +7,21 @@ import ExternalLinkButton from "../components/ExternalLinkButton";
 
 const Hero = () => {
   return (
-    <Box component="section" aria-labelledby="hero-title">
+    <Box
+      component="section"
+      aria-labelledby="hero-title"
+      sx={{
+        "&::before": {
+          content: '""',
+          display: "block",
+          width: 120,
+          height: 5,
+          mb: 3,
+          borderRadius: 5,
+          background: "linear-gradient(90deg, #75E3A0, #A9E8C0, #4B9D73)",
+        },
+      }}
+    >
       <Stack spacing={2}>
         <Typography
           id="hero-title"
@@ -17,6 +31,7 @@ const Hero = () => {
             fontWeight: 700,
             lineHeight: 1.1,
             letterSpacing: "-0.04em",
+            textShadow: "0 0 28px rgba(117, 227, 160, 0.2)",
           }}
         >
           Sergio Floreán Chávez
@@ -26,7 +41,14 @@ const Hero = () => {
           Full-Stack Developer
         </Typography>
 
-        <Typography color="primary.main" sx={{ fontWeight: 600 }}>
+        <Typography
+          color="primary.main"
+          sx={{
+            fontFamily: '"Courier New", monospace',
+            fontWeight: 600,
+            letterSpacing: "0.04em",
+          }}
+        >
           React · TypeScript · Node.js
         </Typography>
 
